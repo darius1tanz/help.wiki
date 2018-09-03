@@ -1,0 +1,1 @@
+https://github.com/elastic/elasticsearch-php/blob/37a572b99b443f907cd3b0a2801fcdea3cbd9d31/docs/build/Elasticsearch/Client.asciidoc#Elasticsearch_Clientsuggest_suggest
